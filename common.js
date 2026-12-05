@@ -153,7 +153,7 @@ document.addEventListener('keydown', e => {
 // ===== Отправка обращений и заявок на почту без своего сервера (сервис Web3Forms) =====
 // 1) На https://web3forms.com введите barinovasofia96@gmail.com — ключ придёт в письме.
 // 2) Вставьте ключ ниже вместо ВСТАВЬТЕ_КЛЮЧ. Ключ публичный, прятать его не нужно.
-DK.mail = { accessKey: 'ВСТАВЬТЕ_КЛЮЧ', endpoint: 'https://api.web3forms.com/submit' };
+DK.mail = { accessKey: '9682cdac-a63d-4cd9-83ac-05b1e9899244', endpoint: 'https://api.web3forms.com/submit' };
 DK.sendMail = async function (subject, fields) {
   if (!DK.mail.accessKey || DK.mail.accessKey.indexOf('ВСТАВЬТЕ') === 0) return { ok: false, error: 'Отправка почты ещё не настроена' };
   try {
